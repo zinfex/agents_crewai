@@ -1,0 +1,17 @@
+[project]
+name = "agents-crewai"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Souzaa",email = "zinfegr@gmail.com"}
+]
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "python-dotenv (>=1.1.1,<1.2.0)",
+    "crewai",
+    "crewai-tools"
+]
+
+
+[tool.poetry]
+package-mode = false
